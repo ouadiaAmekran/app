@@ -1,0 +1,118 @@
+.import-products-container {
+  padding: 20px;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.label-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+input[type="file"] {
+  margin-bottom: 8px;
+}
+
+.file-name {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.submit-button {
+  background-color: #4c00ff;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background-color: #3600b3;
+}
+
+.template-button {
+  background-color: #10b981;
+  color: white;
+  font-weight: bold;
+  padding: 10px 24px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.template-button:hover {
+  background-color: #059669;
+}
+
+.download-icon {
+  margin-right: 6px;
+}
+
+.instructions-box {
+  background-color: white;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.instructions-box h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.instructions-box p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.instruction-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.instruction-table th,
+.instruction-table td {
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+  font-size: 14px;
+}
+
+.instruction-table thead {
+  background-color: #f9fafb;
+  font-weight: bold;
+}
+
+.required {
+  color: red;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.optional {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: normal;
+}
